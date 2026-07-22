@@ -1,0 +1,25 @@
+# Build do CMake
+/build/
+/cmake-build-*/
+/out/
+/docs/
+
+#LINUX WIN
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+#VSCODE
+.cache/
+.idea/
+.vscode/
+compile_commands.json
+#LOGS
+
+*.log
+.DS_Store
+Thumbs.db
